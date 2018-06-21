@@ -6,3 +6,5 @@ Topics will be exposited as individual wiki entries,
 * [TWAS](https://github.com/jinghuazhao/Omics-projects/wiki/TWAS)
 * [Mendelian randomisation](https://github.com/jinghuazhao/Omics-projects/wiki/Mendelian-radnomisation)
 * [Predictive analytics](https://github.com/jinghuazhao/Omics-projects/wiki/Predictive-analytics)
+
+These are related to several pipelines on GitHub.
