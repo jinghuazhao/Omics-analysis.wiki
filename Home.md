@@ -11,6 +11,7 @@ These are related to several repositories on GitHub.
 
 * [FM-pipeline](https://github.com/jinghuazhao/FM-pipeline)
 * [PW-pipeline](https://github.com/jinghuazhao/PW-pipeline)
+* [SUMSTATS](https://github.com/jinghuazhao/SUMSTATS)
 * [TWAS-pipeline](https://github.com/jinghuazhao/TWAS-pipeline)
 * [EWAS-fusion](https://github.com/jinghuazhao/EWAS-fusion)
 * [Mixed-Models](https://github.com/jinghuazhao/Mixed-Models)
