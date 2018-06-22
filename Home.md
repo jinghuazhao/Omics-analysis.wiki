@@ -17,3 +17,15 @@ These are related to several repositories on GitHub.
 * [Mixed-Models](https://github.com/jinghuazhao/Mixed-Models)
 
 along with [software-notes](https://github.com/jinghuazhao/software-notes) which details many technical issues.
+
+## Resources
+
+https://www.genomicsengland.co.uk/ and [centres](https://www.genomicsengland.co.uk/taking-part/genomic-medicine-centres/)
+
+http://human-phenotype-ontology.github.io/about.html
+
+http://www.ukbiobank.ac.uk/
+
+https://www.astrazeneca.com/
+
+https://opensource.microsoft.com/
