@@ -1,5 +1,5 @@
 
-Topics will be elaborated as individual wiki entries,
+Results will be elaborated as individual wiki entries below,
 
 * [Fine-mapping](https://github.com/jinghuazhao/Omics-projects/wiki/Fine-mapping)
 * [Pathway analysis](https://github.com/jinghuazhao/Omics-projects/wiki/pathway-analysis)
