@@ -1,1 +1,1 @@
-To be added
+To work on https://github.com/bvilhjal/ldpred.
