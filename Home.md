@@ -18,6 +18,6 @@ These are related to several repositories on GitHub.
 
 along with [software-notes](https://github.com/jinghuazhao/software-notes) which details many technical issues. Some useful [resources](https://github.com/jinghuazhao/Omics-projects/wiki/Resources) are also listed.
 
-### References,
+### References
 
 Evangelou E (2018) Genetic Epidemiology-Methods and Protocols. Springer
