@@ -1,1 +1,1 @@
-See [here](https://github.com/jinghuazhao/software-notes/tree/master/R-packages) for example analysis.
+Besides the TwoSampleMR documentation website, https://mrcieu.github.io/TwoSampleMR/, Section on [software-notes](https://github.com/jinghuazhao/software-notes/tree/master/R-packages) for example analysis.
