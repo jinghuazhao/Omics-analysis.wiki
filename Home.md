@@ -1,5 +1,5 @@
 
-Results (e.g. [BMI/](https://github.com/jinghuazhao/Omics-analysis/tree/master/BMI)) will be elaborated as individual wiki entries below,
+Results will be elaborated as individual wiki entries below,
 
 * [Fine-mapping](https://github.com/jinghuazhao/Omics-projects/wiki/Fine-mapping)
 * [Pathway analysis](https://github.com/jinghuazhao/Omics-projects/wiki/pathway-analysis)
