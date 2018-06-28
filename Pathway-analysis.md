@@ -1,1 +1,1 @@
-Perhaps it is not obvious the reference panel is built in the relevant software.
+Perhaps it is not obvious the reference panel as built in the relevant is software still relevant.
