@@ -7,7 +7,7 @@ Results will be elaborated as individual wiki entries below,
 * [Mendelian randomisation](https://github.com/jinghuazhao/Omics-projects/wiki/Mendelian-randomisation)
 * [Predictive analytics](https://github.com/jinghuazhao/Omics-projects/wiki/Predictive-analytics)
 
-Note the pathway analysis only use DEPICT v1_rel194. These are related to several repositories on GitHub.
+Note the pathway analysis only uses DEPICT v1_rel194. These are related to several repositories on GitHub.
 
 * [FM-pipeline](https://github.com/jinghuazhao/FM-pipeline)
 * [PW-pipeline](https://github.com/jinghuazhao/PW-pipeline)
