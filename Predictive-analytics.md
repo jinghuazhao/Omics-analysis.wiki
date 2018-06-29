@@ -1,3 +1,7 @@
 FUSION utility `make_score.R` is useful for prediction.
 
-Closely related is https://github.com/bvilhjal/ldpred.
+Closely related are 
+* LDpred, https://github.com/bvilhjal/ldpred 
+* LASSOsum, https://github.com/tshmak/lassosum
+
+both use GWAS summary statistics.
