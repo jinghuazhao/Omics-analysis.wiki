@@ -1,7 +1,6 @@
 ## Resources
 
 * https://www.genomicsengland.co.uk/ and [centres](https://www.genomicsengland.co.uk/taking-part/genomic-medicine-centres/)
-* http://human-phenotype-ontology.github.io/about.html
 * http://www.ukbiobank.ac.uk/
 * https://www.astrazeneca.com/
 * https://opensource.microsoft.com/
@@ -11,3 +10,11 @@
 * Sanger Imputation Service, https://imputation.sanger.ac.uk/
 * The Michigan imputation server, https://imputationserver.sph.umich.edu/start.html
 * Code for 1000Genomes populations, http://www.internationalgenome.org/category/population/
+
+## Annotation
+
+* http://www.ensembl.org/
+* http://eqtl.uchicago.edu/cgi-bin/gbrowse/
+* https://www.ebi.ac.uk/Tools/geuvadis-das/
+* http://human-phenotype-ontology.github.io/about.html
+* https://genome.ucsc.edu/
