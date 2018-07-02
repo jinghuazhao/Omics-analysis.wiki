@@ -13,6 +13,7 @@ Note the pathway analysis only uses DEPICT v1_rel194. These are related to sever
 * [PW-pipeline](https://github.com/jinghuazhao/PW-pipeline)
 * [SUMSTATS](https://github.com/jinghuazhao/SUMSTATS)
 * [TWAS-pipeline](https://github.com/jinghuazhao/TWAS-pipeline)
+* [hess-pipeline](https://github.com/jinghuazhao/hess-pipeline)
 * [EWAS-fusion](https://github.com/jinghuazhao/EWAS-fusion)
 * [Mixed-Models](https://github.com/jinghuazhao/Mixed-Models)
 
