@@ -1,4 +1,4 @@
-## Resources
+## Centres
 
 * https://www.genomicsengland.co.uk/ and [centres](https://www.genomicsengland.co.uk/taking-part/genomic-medicine-centres/)
 * http://www.ukbiobank.ac.uk/
@@ -11,7 +11,7 @@
 * The Michigan imputation server, https://imputationserver.sph.umich.edu/start.html
 * Code for 1000Genomes populations, http://www.internationalgenome.org/category/population/
 
-## Annotation
+## Omics data
 
 * http://www.ensembl.org/
 * https://genome.ucsc.edu/
