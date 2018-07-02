@@ -14,7 +14,7 @@
 ## Annotation
 
 * http://www.ensembl.org/
+* https://genome.ucsc.edu/
 * http://eqtl.uchicago.edu/cgi-bin/gbrowse/
 * https://www.ebi.ac.uk/Tools/geuvadis-das/
 * http://human-phenotype-ontology.github.io/about.html
-* https://genome.ucsc.edu/
