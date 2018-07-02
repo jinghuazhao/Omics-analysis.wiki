@@ -16,5 +16,7 @@
 * http://www.ensembl.org/
 * https://genome.ucsc.edu/
 * http://eqtl.uchicago.edu/cgi-bin/gbrowse/
+* https://www.ncbi.nlm.nih.gov/geo/
+* https://www.ncbi.nlm.nih.gov/sra
 * https://www.ebi.ac.uk/Tools/geuvadis-das/
 * http://human-phenotype-ontology.github.io/about.html
