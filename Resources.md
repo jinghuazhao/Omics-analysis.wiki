@@ -1,10 +1,3 @@
-## Centres
-
-* https://www.genomicsengland.co.uk/ and [centres](https://www.genomicsengland.co.uk/taking-part/genomic-medicine-centres/)
-* http://www.ukbiobank.ac.uk/
-* https://www.astrazeneca.com/
-* https://opensource.microsoft.com/
-
 ## Omics resources
 
 * http://www.ensembl.org/
@@ -19,6 +12,13 @@
 * http://human-phenotype-ontology.github.io/about.html
 * https://www.targetvalidation.org/
 * http://www.phenoscanner.medschl.cam.ac.uk/phenoscanner
+
+## Centres
+
+* https://www.genomicsengland.co.uk/ and [centres](https://www.genomicsengland.co.uk/taking-part/genomic-medicine-centres/)
+* http://www.ukbiobank.ac.uk/
+* https://www.astrazeneca.com/
+* https://opensource.microsoft.com/
 
 ## Imputation
 
