@@ -5,12 +5,6 @@
 * https://www.astrazeneca.com/
 * https://opensource.microsoft.com/
 
-## Imputation
-
-* Sanger Imputation Service, https://imputation.sanger.ac.uk/
-* The Michigan imputation server, https://imputationserver.sph.umich.edu/start.html
-* Code for 1000Genomes populations, http://www.internationalgenome.org/category/population/
-
 ## Omics resources
 
 * http://www.ensembl.org/
@@ -25,3 +19,9 @@
 * http://human-phenotype-ontology.github.io/about.html
 * https://www.targetvalidation.org/
 * http://www.phenoscanner.medschl.cam.ac.uk/phenoscanner
+
+## Imputation
+
+* Sanger Imputation Service, https://imputation.sanger.ac.uk/
+* The Michigan imputation server, https://imputationserver.sph.umich.edu/start.html
+* Code for 1000Genomes populations, http://www.internationalgenome.org/category/population/
