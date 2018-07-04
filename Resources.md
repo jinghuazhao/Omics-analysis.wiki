@@ -16,6 +16,7 @@
 * http://www.ensembl.org/
 * https://genome.ucsc.edu/
 * http://eqtl.uchicago.edu/cgi-bin/gbrowse/
+* http://exac.broadinstitute.org/
 * https://www.omim.org/
 * https://www.ncbi.nlm.nih.gov/geo/
 * https://www.ncbi.nlm.nih.gov/sra
