@@ -11,12 +11,16 @@
 * The Michigan imputation server, https://imputationserver.sph.umich.edu/start.html
 * Code for 1000Genomes populations, http://www.internationalgenome.org/category/population/
 
-## Omics data
+## Omics resources
 
 * http://www.ensembl.org/
 * https://genome.ucsc.edu/
 * http://eqtl.uchicago.edu/cgi-bin/gbrowse/
+* https://www.omim.org/
 * https://www.ncbi.nlm.nih.gov/geo/
 * https://www.ncbi.nlm.nih.gov/sra
+* https://www.ncbi.nlm.nih.gov/clinvar/
 * https://www.ebi.ac.uk/Tools/geuvadis-das/
 * http://human-phenotype-ontology.github.io/about.html
+* https://www.targetvalidation.org/
+* http://www.phenoscanner.medschl.cam.ac.uk/phenoscanner
