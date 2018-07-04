@@ -13,15 +13,15 @@
 * https://www.targetvalidation.org/
 * http://www.phenoscanner.medschl.cam.ac.uk/phenoscanner
 
+## Imputation
+
+* Sanger Imputation Service, https://imputation.sanger.ac.uk/
+* The Michigan imputation server, https://imputationserver.sph.umich.edu/start.html
+* Code for 1000Genomes populations, http://www.internationalgenome.org/category/population/
+
 ## Centres
 
 * https://www.genomicsengland.co.uk/ and [centres](https://www.genomicsengland.co.uk/taking-part/genomic-medicine-centres/)
 * http://www.ukbiobank.ac.uk/
 * https://www.astrazeneca.com/
 * https://opensource.microsoft.com/
-
-## Imputation
-
-* Sanger Imputation Service, https://imputation.sanger.ac.uk/
-* The Michigan imputation server, https://imputationserver.sph.umich.edu/start.html
-* Code for 1000Genomes populations, http://www.internationalgenome.org/category/population/
