@@ -4,6 +4,7 @@
 * https://genome.ucsc.edu/
 * http://eqtl.uchicago.edu/cgi-bin/gbrowse/
 * http://exac.broadinstitute.org/
+* http://www.internationalgenome.org/ ([ftp site](ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/))
 * https://www.omim.org/
 * https://www.ncbi.nlm.nih.gov/geo/
 * https://www.ncbi.nlm.nih.gov/sra
