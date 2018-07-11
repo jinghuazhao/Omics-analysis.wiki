@@ -15,7 +15,6 @@ https://www.genomeweb.com/
 * https://www.ncbi.nlm.nih.gov/clinvar/
 * https://www.ebi.ac.uk/Tools/geuvadis-das/
 * http://human-phenotype-ontology.github.io/about.html
-* https://www.facebase.org/
 * https://www.targetvalidation.org/
 * http://www.phenoscanner.medschl.cam.ac.uk/phenoscanner
 
