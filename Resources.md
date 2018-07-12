@@ -4,8 +4,8 @@ https://www.genomeweb.com/
 
 ## Omics resources
 
-* http://www.ensembl.org/
-* https://genome.ucsc.edu/
+* http://www.ensembl.org/, http://www.ensembl.org/info/data/ftp/index.html
+* https://genome.ucsc.edu/, http://hgdownload.cse.ucsc.edu/downloads.html
 * http://eqtl.uchicago.edu/cgi-bin/gbrowse/
 * http://exac.broadinstitute.org/
 * http://www.internationalgenome.org/ ([ftp site](ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/))
