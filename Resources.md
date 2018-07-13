@@ -8,6 +8,7 @@ https://www.genomeweb.com/
 * https://genome.ucsc.edu/, http://hgdownload.cse.ucsc.edu/downloads.html
 * http://eqtl.uchicago.edu/cgi-bin/gbrowse/
 * http://exac.broadinstitute.org/
+* https://www.gencodegenes.org/releases/current.html
 * http://www.internationalgenome.org/ ([ftp site](ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/))
 * https://img.jgi.doe.gov/
 * https://www.omim.org/
