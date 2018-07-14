@@ -11,10 +11,10 @@ https://www.genomeweb.com/
 * https://www.gencodegenes.org/releases/current.html
 * http://www.internationalgenome.org/ ([ftp site](ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/))
 * https://img.jgi.doe.gov/
-* https://www.omim.org/
-* https://www.ncbi.nlm.nih.gov/geo/
-* https://www.ncbi.nlm.nih.gov/sra
 * https://www.ncbi.nlm.nih.gov/clinvar/
+* https://www.ncbi.nlm.nih.gov/geo/
+* https://www.ncbi.nlm.nih.gov/omim
+* https://www.ncbi.nlm.nih.gov/sra
 * https://www.ebi.ac.uk/Tools/geuvadis-das/
 * http://human-phenotype-ontology.github.io/about.html
 * https://phewascatalog.org/
