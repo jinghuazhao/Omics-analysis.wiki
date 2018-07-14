@@ -17,6 +17,7 @@ https://www.genomeweb.com/
 * https://www.ncbi.nlm.nih.gov/clinvar/
 * https://www.ebi.ac.uk/Tools/geuvadis-das/
 * http://human-phenotype-ontology.github.io/about.html
+* https://phewascatalog.org/
 * https://www.targetvalidation.org/
 * http://www.phenoscanner.medschl.cam.ac.uk/phenoscanner
 
@@ -29,6 +30,6 @@ https://www.genomeweb.com/
 ## Centres
 
 * https://www.genomicsengland.co.uk/ and [centres](https://www.genomicsengland.co.uk/taking-part/genomic-medicine-centres/)
-* http://www.ukbiobank.ac.uk/
+* http://www.ukbiobank.ac.uk/, http://www.ukbiobank.ac.uk/tag/phewas/
 * https://www.astrazeneca.com/
 * https://opensource.microsoft.com/
