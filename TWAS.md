@@ -1,3 +1,5 @@
+Two repistories, TWAS-pipeline and EWAS-fusion, dedicate to this topic.
+
 FUSIOIN.assoc_test.R --coloc_P --GWASN leads to the follow columns,
 
 **Column** |  **Statistics**
