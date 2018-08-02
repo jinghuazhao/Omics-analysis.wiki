@@ -20,6 +20,7 @@ https://www.genomeweb.com/
 * https://www.ebi.ac.uk/Tools/geuvadis-das/
 * http://human-phenotype-ontology.github.io/about.html
 * https://phewascatalog.org/
+* http://planttfdb.cbi.pku.edu.cn/
 * https://www.sanger.ac.uk/science/tools
 * https://www.targetvalidation.org/
 * http://www.phenoscanner.medschl.cam.ac.uk/phenoscanner
