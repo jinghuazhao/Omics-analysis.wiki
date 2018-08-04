@@ -19,6 +19,7 @@ https://www.genomeweb.com/
 * https://www.ncbi.nlm.nih.gov/sra
 * https://www.ebi.ac.uk/gwas/
 * https://www.ebi.ac.uk/Tools/geuvadis-das/
+* http://flybase.org/
 * http://human-phenotype-ontology.github.io/about.html
 * https://phewascatalog.org/
 * http://planttfdb.cbi.pku.edu.cn/
