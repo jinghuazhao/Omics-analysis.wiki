@@ -4,6 +4,7 @@ https://www.genomeweb.com/
 
 ## Omics resources
 
+* https://civicdb.org/home
 * http://www.ensembl.org/, http://www.ensembl.org/info/data/ftp/index.html
 * https://genome.ucsc.edu/, http://hgdownload.cse.ucsc.edu/downloads.html
 * http://eqtl.uchicago.edu/cgi-bin/gbrowse/
