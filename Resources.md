@@ -29,6 +29,7 @@ https://www.genomeweb.com/
 * https://string-db.org/
 * https://www.targetvalidation.org/
 * http://www.phenoscanner.medschl.cam.ac.uk/phenoscanner
+* https://www.uniprot.org/
 * http://www.yeastgenome.org/
 
 ## Imputation
