@@ -44,3 +44,7 @@ https://www.genomeweb.com/
 * http://www.ukbiobank.ac.uk/, http://www.ukbiobank.ac.uk/tag/phewas/
 * https://www.astrazeneca.com/
 * https://opensource.microsoft.com/
+
+## Case studies
+
+Stewart E, et al. (2018) Identification of Therapeutic Targets in Rhabdomyosarcoma through Integrated Genomic, Epigenomic, and Proteomic Analyses. Cancer Cell 34, 1-16, https://doi.org/10.1016/j.ccell.2018.07.012.
