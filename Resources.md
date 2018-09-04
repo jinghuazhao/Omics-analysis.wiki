@@ -42,6 +42,7 @@ https://www.genomeweb.com/
 ## Centres
 
 * https://www.genomicsengland.co.uk/ and [centres](https://www.genomicsengland.co.uk/taking-part/genomic-medicine-centres/)
+* https://www.hdruk.ac.uk/
 * http://www.ukbiobank.ac.uk/, http://www.ukbiobank.ac.uk/tag/phewas/
 * https://www.astrazeneca.com/
 * https://opensource.microsoft.com/
