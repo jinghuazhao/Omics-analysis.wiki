@@ -4,6 +4,7 @@ https://www.genomeweb.com/
 
 ## Omics resources
 
+* https://amtdb.org/
 * https://civicdb.org/home
 * http://crispr.mit.edu/
 * http://www.ensembl.org/, http://www.ensembl.org/info/data/ftp/index.html
