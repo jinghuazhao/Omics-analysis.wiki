@@ -29,6 +29,7 @@ https://www.genomeweb.com/
 * https://phewascatalog.org/
 * http://planttfdb.cbi.pku.edu.cn/
 * https://www.sanger.ac.uk/science/tools
+* https://www.sanger.ac.uk/resources/downloads/human/hapmap3.html
 * https://string-db.org/
 * https://www.targetvalidation.org/
 * http://www.phenoscanner.medschl.cam.ac.uk/phenoscanner
