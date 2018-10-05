@@ -9,6 +9,7 @@ https://www.genomeweb.com/
 * http://crispr.mit.edu/
 * http://www.ensembl.org/, http://www.ensembl.org/info/data/ftp/index.html
 * https://genome.ucsc.edu/, http://hgdownload.cse.ucsc.edu/downloads.html
+* http://genome.ucsc.edu/cgi-bin/hgGtexTrackSettings?db=hg19&g=gtexEqtlCluster
 * http://eqtl.uchicago.edu/cgi-bin/gbrowse/
 * http://exac.broadinstitute.org/
 * https://www.gencodegenes.org/releases/current.html
