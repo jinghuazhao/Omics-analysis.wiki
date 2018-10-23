@@ -7,6 +7,7 @@ https://www.genomeweb.com/
 * https://amtdb.org/
 * https://civicdb.org/home
 * http://crispr.mit.edu/
+* https://data.color.com/
 * http://www.ensembl.org/, http://www.ensembl.org/info/data/ftp/index.html
 * https://genome.ucsc.edu/, http://hgdownload.cse.ucsc.edu/downloads.html
 * http://genome.ucsc.edu/cgi-bin/hgGtexTrackSettings?db=hg19&g=gtexEqtlCluster
