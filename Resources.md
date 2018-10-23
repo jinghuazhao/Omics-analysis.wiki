@@ -12,6 +12,7 @@ https://www.genomeweb.com/
 * http://genome.ucsc.edu/cgi-bin/hgGtexTrackSettings?db=hg19&g=gtexEqtlCluster
 * http://eqtl.uchicago.edu/cgi-bin/gbrowse/
 * http://exac.broadinstitute.org/
+* http://geneatlas.roslin.ed.ac.uk/
 * https://www.gencodegenes.org/releases/current.html
 * https://www.genecards.org
 * https://grassius.org/
