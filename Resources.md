@@ -17,6 +17,7 @@ https://www.genomeweb.com/
 * https://www.gencodegenes.org/releases/current.html
 * https://www.genecards.org
 * https://grassius.org/
+* http://www.humanmine.org/
 * http://www.internationalgenome.org/ ([ftp site](ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/))
 * http://jimb.stanford.edu/giab/
 * https://img.jgi.doe.gov/
