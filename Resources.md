@@ -6,6 +6,7 @@ https://www.genomeweb.com/
 
 * https://amtdb.org/
 * http://bigd.big.ac.cn/ewas/index (EWAS atlas)
+* http://servers.binf.ku.dk/bloodspot/ (BloodSpot)
 * https://civicdb.org/home
 * http://crispr.mit.edu/
 * https://data.color.com/
