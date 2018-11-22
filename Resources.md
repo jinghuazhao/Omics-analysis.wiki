@@ -5,6 +5,7 @@ https://www.genomeweb.com/
 ## Omics resources
 
 * https://amtdb.org/
+* http://bigd.big.ac.cn/ewas/index (EWAS atlas)
 * https://civicdb.org/home
 * http://crispr.mit.edu/
 * https://data.color.com/
