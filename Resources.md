@@ -23,6 +23,7 @@ https://www.genomeweb.com/
 * http://www.internationalgenome.org/ ([ftp site](ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/))
 * http://jimb.stanford.edu/giab/
 * https://img.jgi.doe.gov/
+* https://ldlink.nci.nih.gov/
 * https://www.ncbi.nlm.nih.gov/clinvar/
 * https://www.ncbi.nlm.nih.gov/geo/
 * https://www.ncbi.nlm.nih.gov/omim
