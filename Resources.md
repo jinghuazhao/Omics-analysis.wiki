@@ -59,4 +59,4 @@ https://www.genomeweb.com/
 
 ## Case studies
 
-Stewart E, et al. (2018). Identification of therapeutic targets in rhabdomyosarcoma through integrated genomic, epigenomic, and proteomic Analyses. Cancer Cell 34:1-16, https://doi.org/10.1016/j.ccell.2018.07.012.
+Stewart E, et al. (2018). Identification of therapeutic targets in rhabdomyosarcoma through integrated genomic, epigenomic, and proteomic analyses. Cancer Cell 34:1-16, https://doi.org/10.1016/j.ccell.2018.07.012.
