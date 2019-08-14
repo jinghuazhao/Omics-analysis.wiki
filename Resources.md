@@ -35,10 +35,11 @@ https://www.genomeweb.com/
 * http://human-phenotype-ontology.github.io/about.html
 * https://phewascatalog.org/
 * http://planttfdb.cbi.pku.edu.cn/
+* https://string-db.org/
+* https://vaccinedb.sysbio.tools/
 * https://www.sanger.ac.uk/science/tools
 * https://www.sanger.ac.uk/resources/downloads/human/hapmap3.html
 * http://www.snp-nexus.org/
-* https://string-db.org/
 * https://www.targetvalidation.org/
 * http://www.phenoscanner.medschl.cam.ac.uk/phenoscanner
 * https://www.uniprot.org/
