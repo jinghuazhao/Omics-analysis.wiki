@@ -5,6 +5,7 @@ https://www.genomeweb.com/
 ## Omics resources
 
 * https://amtdb.org/
+* https://atlas.ctglab.nl/ (GWAS atlas)
 * http://bigd.big.ac.cn/ewas/index (EWAS atlas)
 * http://servers.binf.ku.dk/bloodspot/ (BloodSpot)
 * https://civicdb.org/home
