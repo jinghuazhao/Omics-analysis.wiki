@@ -36,6 +36,7 @@ https://www.genomeweb.com/
 * http://human-phenotype-ontology.github.io/about.html
 * https://phewascatalog.org/
 * http://planttfdb.cbi.pku.edu.cn/
+* http://www.ppmi-info.org/
 * https://string-db.org/
 * https://vaccinedb.sysbio.tools/
 * https://www.sanger.ac.uk/science/tools
