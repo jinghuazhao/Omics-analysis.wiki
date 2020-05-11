@@ -50,7 +50,7 @@ https://www.genomeweb.com/
 
 ## Imputation
 
-* Sanger Imputation Service, https://imputation.sanger.ac.uk/
+* Sanger Imputation Service, https://imputation.sanger.ac.uk/ ([Globus Connect Personal for Linux](https://docs.globus.org/how-to/globus-connect-personal-linux/#globus-connect-personal-cli))
 * The Michigan imputation server, https://imputationserver.sph.umich.edu/start.html
 * Code for 1000Genomes populations, http://www.internationalgenome.org/category/population/
 
