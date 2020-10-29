@@ -4,6 +4,7 @@ https://www.genomeweb.com/
 
 ## Omics resources
 
+* https://covirus.cc/drugs/
 * http://clingen.igib.res.in/indigen/
 * http://www.interactome-atlas.org/
 * https://amtdb.org/
