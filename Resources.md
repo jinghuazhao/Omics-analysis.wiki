@@ -4,6 +4,7 @@ https://www.genomeweb.com/
 
 ## Omics resources
 
+* http://clingen.igib.res.in/indigen/
 * http://www.interactome-atlas.org/
 * https://amtdb.org/
 * https://atlas.ctglab.nl/ (GWAS atlas)
