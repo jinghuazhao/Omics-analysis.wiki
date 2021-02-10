@@ -2,6 +2,10 @@
 
 https://www.genomeweb.com/
 
+## Science Webinars
+
+https://www.sciencemag.org
+
 ## Omics resources
 * http://bioinformatics.charite.de/promiscuous2/index.php
 * https://bigd.big.ac.cn/aging/index
