@@ -45,7 +45,6 @@ https://www.sciencemag.org
 * https://phewascatalog.org/
 * http://planttfdb.cbi.pku.edu.cn/
 * http://www.ppmi-info.org/
-* https://string-db.org/
 * https://vaccinedb.sysbio.tools/
 * https://www.sanger.ac.uk/science/tools
 * https://www.sanger.ac.uk/resources/downloads/human/hapmap3.html
@@ -65,6 +64,7 @@ https://www.sciencemag.org
 * RCSB, https://www.rcsb.org/
 * Interactome3D, https://interactome3d.irbbarcelona.org/
 * Interactome INSIDER, http://interactomeinsider.yulab.org/
+* https://string-db.org/
 
 ## Centres
 * https://www.astrazeneca.com/
