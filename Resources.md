@@ -7,6 +7,7 @@ https://www.genomeweb.com/
 https://www.sciencemag.org
 
 ## Omics resources
+* https://www.pgrn.org/
 * https://www.pharmgkb.org/
 * https://pharmaintelligence.informa.com/
 * http://bioinformatics.charite.de/promiscuous2/index.php
