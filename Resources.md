@@ -7,11 +7,11 @@ https://www.genomeweb.com/
 https://www.sciencemag.org
 
 ## Omics resources
+* https://pharmaintelligence.informa.com/
 * http://bioinformatics.charite.de/promiscuous2/index.php
 * https://bigd.big.ac.cn/aging/index
 * https://covirus.cc/drugs/
 * http://clingen.igib.res.in/indigen/
-* http://www.interactome-atlas.org/
 * https://amtdb.org/
 * https://atlas.ctglab.nl/ (GWAS atlas)
 * http://bigd.big.ac.cn/ewas/index (EWAS atlas)
@@ -62,6 +62,7 @@ https://www.sciencemag.org
 
 ## PPI
 * RCSB, https://www.rcsb.org/
+* http://www.interactome-atlas.org/
 * Interactome3D, https://interactome3d.irbbarcelona.org/
 * Interactome INSIDER, http://interactomeinsider.yulab.org/
 * https://string-db.org/
