@@ -37,6 +37,7 @@ https://www.sciencemag.org
 * https://ldlink.nci.nih.gov/
 * https://www.ncbi.nlm.nih.gov/clinvar/
 * https://www.ncbi.nlm.nih.gov/geo/
+* https://www.ncbi.nlm.nih.gov/gtr/
 * https://www.ncbi.nlm.nih.gov/omim
 * https://www.ncbi.nlm.nih.gov/sra
 * https://www.ebi.ac.uk/gwas/
