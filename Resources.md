@@ -2,6 +2,10 @@
 
 https://www.genomeweb.com/
 
+## Open science framework
+
+https://osf.io/
+
 ## Science Webinars
 
 https://www.sciencemag.org
