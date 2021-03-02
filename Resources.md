@@ -2,7 +2,7 @@
 
 https://www.genomeweb.com/
 
-## Open science framework
+## Open Science Framework
 
 https://osf.io/
 
