@@ -6,6 +6,10 @@ https://www.genomeweb.com/
 
 https://osf.io/
 
+## sci.city
+
+https://sci.city/
+
 ## Science Webinars
 
 https://www.sciencemag.org
