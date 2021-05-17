@@ -15,6 +15,8 @@ https://sci.city/
 https://www.sciencemag.org
 
 ## Omics resources
+* http://mips.helmholtz-muenchen.de/corum/#download
+* https://bioplex.hms.harvard.edu/interactions.php
 * https://www.pgrn.org/
 * https://www.pharmgkb.org/
 * https://pharmaintelligence.informa.com/
