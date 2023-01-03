@@ -72,6 +72,7 @@ https://www.sciencemag.org
 * Sanger Imputation Service, https://imputation.sanger.ac.uk/ ([Globus Connect Personal for Linux](https://docs.globus.org/how-to/globus-connect-personal-linux/#globus-connect-personal-cli))
 * The Michigan imputation server, https://imputationserver.sph.umich.edu/start.html
 * Code for 1000Genomes populations, http://www.internationalgenome.org/category/population/
+* Genotype imputation workflow, https://www.protocols.io/view/genotype-imputation-workflow-v3-0-e6nvw78dlmkj/v2
 
 ## PPI
 * RCSB, https://www.rcsb.org/
